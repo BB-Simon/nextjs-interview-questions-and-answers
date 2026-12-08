@@ -1,0 +1,10 @@
+node_modules/
+# Intermediate HTML and the Mermaid SVG cache used by the PDF generator
+.pdf-build/
+
+scripts/
+
+package-lock.json
+package.json
+
+tsconfig.json

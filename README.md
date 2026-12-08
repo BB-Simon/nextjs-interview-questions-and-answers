@@ -8,6 +8,26 @@ This library aims to do more than list questions with one-line answers. Each que
 
 ---
 
+## PDF Downloads
+
+- [Basic — Junior Developer](./pdf/basic.pdf)
+- [Intermediate — Mid-Level Developer](./pdf/intermediate.pdf)
+- [Advanced — Senior Developer](./pdf/advanced.pdf)
+
+Each book contains every question of its level, complete and unabridged, with syntax-highlighted code, rendered diagrams, a clickable table of contents, and PDF bookmarks.
+
+To regenerate them after editing the Markdown (requires Node.js 20+):
+
+```bash
+npm install
+npx playwright install chromium   # first time only
+npm run pdf:all                   # or pdf:basic, pdf:intermediate, pdf:advanced
+```
+
+The generator lives in `scripts/` and is built on Playwright (Chromium), markdown-it, Shiki and Mermaid. Every run checks that all questions, code blocks, diagrams, links and source text lines made it into the PDF, and exits with an error if anything is missing.
+
+---
+
 ## Learning Objectives
 
 After working through this library you should be able to:
@@ -31,6 +51,8 @@ After working through this library you should be able to:
 ├── basic/          # 23 questions — Junior level
 ├── intermediate/   # 24 questions — Mid-level
 ├── advance/        # 27 questions — Senior level
+├── pdf/            # Generated PDF books (basic, intermediate, advanced)
+├── scripts/        # PDF generator (npm run pdf:all)
 └── README.md       # You are here
 ```
 
